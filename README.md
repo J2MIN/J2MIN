@@ -1,21 +1,106 @@
 # Hi, I'm J2MIN 👋
 
-### Robotics & Autonomous Systems Developer
+### Robotics & Autonomous Systems
 
-IoT를 전공하고 있으며, **Robotics, Autonomous Driving, Autonomous UAV Software** 분야를 중심으로 개발 경험을 쌓고 있습니다.
+IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경험을 바탕으로  
+**드론, 로보틱스, 자율주행 소프트웨어** 분야의 시스템 통합과 자율화에 관심을 두고 있습니다.
 
-산업용 드론 개발과 비행 테스트 경험을 바탕으로, 센서와 비행제어 시스템을 통합해 실제 환경에서 동작하는 자율 시스템을 만드는 데 관심이 있습니다.
+현재는 **PX4, ROS 2, Raspberry Pi 5** 기반 자율비행 시스템을 개발하고 있습니다.
 
 ---
 
-## About Me
+## Featured Projects
 
-- IoT 전공
-- 산업용 드론 개발 및 비행 테스트 경험
-- Pixhawk/PX4 기반 비행제어 및 센서 연동 경험
-- ROS 2 기반 자율비행 시스템 개발
-- LiDAR / Camera 기반 UAV 데이터 수집 및 연구
-- 국내 학술대회 논문 작성 및 발표 경험
+### 🛰️ TrailGuard — Autonomous Drone Patrol System
+
+비공식 탐방로를 자율 순찰하며 사람을 탐지하고, 관제 시스템과 연동해 현장 상황을 확인하고 대응할 수 있도록 만든 **졸업작품 프로젝트**입니다.
+
+**Implemented**
+- Intel RealSense D455 영상 기반 사람 탐지
+- Raspberry Pi 5에서 YOLOv8n 추론
+- 사람 탐지 시 MAVLink 기반 ArduPilot BRAKE 제어
+- 탐지 사진 및 위치 정보를 관제 시스템으로 전송
+- 실시간 영상, 지도, 기체 상태, 배터리, 로그 모니터링
+- 경고 방송, 정찰 재개, 강제 복귀, 녹화 및 캡처 기능
+- FastAPI 기반 관제 연동 및 SQLite 로그 저장
+
+**Tech**
+`Raspberry Pi 5` `RealSense D455` `YOLOv8n` `MAVLink` `ArduPilot` `FastAPI` `SQLite`
+
+---
+
+### 🚁 PX4 + ROS 2 Autonomous Drone
+
+Pixhawk 5X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 자율비행 플랫폼**을 개발하고 있습니다.
+
+**Implemented**
+- Pixhawk 5X ↔ Raspberry Pi 5 UART 통신
+- MAVLink 통신 검증
+- uXRCE-DDS 연결
+- ROS 2 Jazzy ↔ PX4 연동
+- `px4_msgs` 기반 PX4 데이터 수신
+
+**In Progress**
+- ROS 2 Offboard Control
+- RealSense D455 / LiDAR 연동
+- VIO / Localization
+- Obstacle Avoidance
+- Camera-based Object Tracking
+
+[View Repository →](https://github.com/J2MIN/px4-ros2-autonomous-drone)
+
+---
+
+### 🏥 CareBridge
+
+지역 보건 인력이 많은 환자 기록을 보다 효율적으로 검토할 수 있도록 설계한 **AI-assisted prioritization prototype**입니다.
+
+**Highlights**
+- 위험 신호 기반 우선순위 워크플로우
+- Human-in-the-loop 의사결정 구조
+- React / TypeScript 기반 웹 프로토타입
+- 한국어 / 영어 / 베트남어 인터페이스
+- GitHub Pages 기반 라이브 데모
+
+[View Repository →](https://github.com/J2MIN/carebridge)  
+[Open Live Demo →](https://j2min.github.io/carebridge/)
+
+---
+
+## Experience
+
+### Industrial UAV Development
+- 산업용 드론 개발 및 비행 테스트
+- 비행제어장치 및 센서 연동
+- 실제 비행시험에서 발생하는 문제 분석 및 검증
+- Pixhawk 기반 비행제어 시스템 구성
+
+### Undergraduate Research
+- LiDAR 및 Camera 기반 UAV 데이터 수집
+- 반복 비행시험 및 데이터 분석
+- 드론 및 센서 시스템 관련 연구
+- 학술대회 논문 작성 및 발표
+
+---
+
+## Research & Publications
+
+### KCC 2026
+**영상 품질과 시간 효율을 고려한 드론 비행 속도 제어 방법**  
+First Author / Presenter
+
+- Variance of Laplacian과 SSIM을 활용한 영상 품질 및 프레임 중첩 분석
+- 고정 속도 비행과 규칙 기반 적응형 속도 제어 비교
+
+### KCC 2025
+**3D 라이다 SLAM과 카메라 객체 인식을 활용한 자율주행 실내 로봇 시스템**  
+Second Author
+
+- LeGO-LOAM 기반 3D Mapping
+- YOLO 기반 객체 인식
+- 제한된 연산 자원 환경에서의 자율주행 시스템 구성
+
+---
 
 ## Core Stack
 
@@ -42,96 +127,6 @@ IoT를 전공하고 있으며, **Robotics, Autonomous Driving, Autonomous UAV So
 
 ---
 
-## Featured Projects
-
-### 🛰️ TrailGuard — Autonomous Drone Patrol System
-
-졸업작품으로 개발한 **드론 기반 비공식 탐방로 순찰 및 관제 시스템**입니다.
-
-드론이 순찰 중 사람을 실시간으로 탐지하면 자동으로 기동을 제어하고, 탐지 위치와 현장 정보를 관제 시스템에 전달해 상황 확인과 후속 조치를 지원하도록 구성했습니다.
-
-**Key Features**
-- YOLOv8n 기반 실시간 사람 탐지
-- 사람 탐지 시 드론 자동 정지
-- 탐지 사진 및 좌표 기반 관제 알림
-- 경고 방송 및 순찰 재개
-- 실시간 영상 / 지도 / 배터리 / 기체 상태 모니터링
-- 탐지 및 관제 기록 관리
-
-**Tech Stack**
-- Raspberry Pi 5
-- Intel RealSense D455
-- YOLOv8n
-- MAVLink / ArduPilot
-- FastAPI
-- SQLite
-
-> Graduation Project
-
-### 🚁 PX4 + ROS 2 Autonomous Drone
-
-Pixhawk 5X와 Raspberry Pi 5를 기반으로 ROS 2 환경에서 자율비행 기능을 개발하고 있습니다.
-
-**Implemented**
-- Pixhawk 5X ↔ Raspberry Pi 5 UART 통신
-- MAVLink 기반 통신 검증
-- uXRCE-DDS 연결
-- ROS 2 Jazzy ↔ PX4 연동
-- `px4_msgs` 기반 PX4 데이터 수신
-
-**Next**
-- ROS 2 Offboard Control
-- Intel RealSense D455 연동
-- LiDAR 연동
-- VIO / Localization
-- Obstacle Avoidance
-- Camera-based Object Tracking
-
-[View Repository →](https://github.com/J2MIN/px4-ros2-autonomous-drone)
-
-### 🏥 CareBridge
-
-지역 보건 인력이 많은 환자 기록을 보다 효율적으로 검토할 수 있도록 설계한 **AI-assisted prioritization prototype**입니다.
-
-**Highlights**
-- 위험 신호 기반 우선순위 워크플로우
-- Human-in-the-loop 의사결정 구조
-- React / TypeScript 기반 웹 프로토타입
-- 한국어 / 영어 / 베트남어 인터페이스
-- GitHub Pages 기반 라이브 데모
-
-[View Repository →](https://github.com/J2MIN/carebridge)  
-[Open Live Demo →](https://j2min.github.io/carebridge/)
-
----
-
-## Experience
-
-### Industrial UAV Development
-
-- 산업용 드론 개발 및 비행 테스트
-- 비행제어장치와 센서 연동
-- 실제 비행시험에서 발생하는 문제 분석 및 검증
-- Pixhawk 기반 비행제어 시스템 구성 경험
-
-### Undergraduate Research
-
-- LiDAR 및 Camera 기반 UAV 데이터 수집
-- 반복 비행시험 및 데이터 분석
-- 드론 및 센서 시스템 관련 연구 수행
-- 학술대회 논문 작성 및 발표
-
----
-
-## Research & Publications
-
-- **KCC 2026** — First Author / Presenter
-- **KCC 2025** — Second Author
-
-드론, 센서 시스템, 데이터 수집 및 분석과 관련된 연구를 수행하고 있습니다.
-
----
-
 ## Currently Working On
 
 ```text
@@ -145,14 +140,3 @@ Obstacle Avoidance
      ↓
 Autonomous Flight
 ```
-
----
-
-## Interests
-
-- Robotics Software
-- Autonomous Driving
-- Autonomous UAV
-- Sensor Fusion & Integration
-- Computer Vision
-- Localization & Navigation
