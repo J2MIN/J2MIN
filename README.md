@@ -4,7 +4,7 @@
 
 IoT를 전공하고 있으며, **Robotics, Autonomous Driving, Autonomous UAV Software** 분야를 중심으로 개발 경험을 쌓고 있습니다.
 
-산업용 드론 개발과 비행 테스트 경험을 바탕으로 현재는 **PX4, ROS 2, Raspberry Pi를 활용한 자율비행 시스템**을 개발하고 있습니다.
+산업용 드론 개발과 비행 테스트 경험을 바탕으로, 센서와 비행제어 시스템을 통합해 실제 환경에서 동작하는 자율 시스템을 만드는 데 관심이 있습니다.
 
 ---
 
@@ -43,6 +43,30 @@ IoT를 전공하고 있으며, **Robotics, Autonomous Driving, Autonomous UAV So
 ---
 
 ## Featured Projects
+
+### 🛰️ TrailGuard — Autonomous Drone Patrol System
+
+졸업작품으로 개발한 **드론 기반 비공식 탐방로 순찰 및 관제 시스템**입니다.
+
+드론이 순찰 중 사람을 실시간으로 탐지하면 자동으로 기동을 제어하고, 탐지 위치와 현장 정보를 관제 시스템에 전달해 상황 확인과 후속 조치를 지원하도록 구성했습니다.
+
+**Key Features**
+- YOLOv8n 기반 실시간 사람 탐지
+- 사람 탐지 시 드론 자동 정지
+- 탐지 사진 및 좌표 기반 관제 알림
+- 경고 방송 및 순찰 재개
+- 실시간 영상 / 지도 / 배터리 / 기체 상태 모니터링
+- 탐지 및 관제 기록 관리
+
+**Tech Stack**
+- Raspberry Pi 5
+- Intel RealSense D455
+- YOLOv8n
+- MAVLink / ArduPilot
+- FastAPI
+- SQLite
+
+> Graduation Project
 
 ### 🚁 PX4 + ROS 2 Autonomous Drone
 
