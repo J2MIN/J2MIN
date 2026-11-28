@@ -89,16 +89,19 @@ Pixhawk 5X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 
 **영상 품질과 시간 효율을 고려한 드론 비행 속도 제어 방법**  
 First Author / Presenter
 
-- Variance of Laplacian과 SSIM을 활용한 영상 품질 및 프레임 중첩 분석
-- 고정 속도 비행과 규칙 기반 적응형 속도 제어 비교
+- Intel RealSense D455를 장착한 드론으로 건물 벽면 자동 비행 데이터 수집
+- Variance of Laplacian 기반 영상 선명도와 SSIM 기반 프레임 중복률 평가
+- 1.0 / 1.5 / 2.0 m/s 고정 속도 조건에서 영상 품질과 시간 효율 비교
+- 선명도와 중복률 임계치를 이용한 규칙 기반 적응형 속도 전략 제안
 
 ### KCC 2025
 **3D 라이다 SLAM과 카메라 객체 인식을 활용한 자율주행 실내 로봇 시스템**  
 Second Author
 
-- LeGO-LOAM 기반 3D Mapping
-- YOLO 기반 객체 인식
-- 제한된 연산 자원 환경에서의 자율주행 시스템 구성
+- Velodyne 3D LiDAR와 LeGO-LOAM 기반 실내 3D SLAM
+- YOLO 기반 2D 객체 인식 및 손동작 인식
+- 객체 정보를 SLAM map 좌표계에 투영한 의미 기반 지도 구성
+- 객체 라벨과 손동작 명령을 활용한 사용자 중심 자율주행 시스템 구현
 
 ---
 
