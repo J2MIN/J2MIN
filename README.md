@@ -1,33 +1,37 @@
 # Hi, I'm J2MIN 👋
 
-IoT를 전공하고 있으며, **Robotics & Autonomous Driving Software** 분야에 관심을 가지고 개발 경험을 쌓고 있습니다.
+### Robotics & Autonomous Systems Developer
 
-산업용 드론 개발 및 비행 테스트 경험을 바탕으로 현재는 **PX4, ROS 2, Raspberry Pi를 활용한 자율비행 시스템**을 개발하고 있습니다.
+IoT를 전공하고 있으며, **Robotics, Autonomous Driving, Autonomous UAV Software** 분야를 중심으로 개발 경험을 쌓고 있습니다.
 
-## Interests
+산업용 드론 개발과 비행 테스트 경험을 바탕으로 현재는 **PX4, ROS 2, Raspberry Pi를 활용한 자율비행 시스템**을 개발하고 있습니다.
 
-- Robotics Software
-- Autonomous Driving
-- Autonomous UAV
-- ROS 2
-- Sensor Integration
-- Computer Vision
+---
 
-## Tech Stack
+## About Me
 
-### Languages
+- IoT 전공
+- 산업용 드론 개발 및 비행 테스트 경험
+- Pixhawk/PX4 기반 비행제어 및 센서 연동 경험
+- ROS 2 기반 자율비행 시스템 개발
+- LiDAR / Camera 기반 UAV 데이터 수집 및 연구
+- 국내 학술대회 논문 작성 및 발표 경험
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+## Core Stack
 
-### Robotics & Embedded
+### Robotics & Systems
 
 ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white)
 ![PX4](https://img.shields.io/badge/PX4-000000?style=flat-square)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### Languages
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### Tools
 
@@ -36,35 +40,73 @@ IoT를 전공하고 있으며, **Robotics & Autonomous Driving Software** 분야
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-## Featured Project
+---
+
+## Featured Projects
 
 ### 🚁 PX4 + ROS 2 Autonomous Drone
 
 Pixhawk 5X와 Raspberry Pi 5를 기반으로 ROS 2 환경에서 자율비행 기능을 개발하고 있습니다.
 
-현재까지 다음 환경을 구성했습니다.
-
+**Implemented**
 - Pixhawk 5X ↔ Raspberry Pi 5 UART 통신
-- MAVLink 통신 검증
+- MAVLink 기반 통신 검증
 - uXRCE-DDS 연결
-- ROS 2 Jazzy와 PX4 연동
+- ROS 2 Jazzy ↔ PX4 연동
 - `px4_msgs` 기반 PX4 데이터 수신
 
-향후 RealSense D455와 LiDAR를 연동하여 장애물 회피 및 객체 추적 기반 자율비행 기능을 구현할 예정입니다.
+**Next**
+- ROS 2 Offboard Control
+- Intel RealSense D455 연동
+- LiDAR 연동
+- VIO / Localization
+- Obstacle Avoidance
+- Camera-based Object Tracking
 
-👉 [PX4 + ROS 2 Autonomous Drone Repository](https://github.com/J2MIN/px4-ros2-autonomous-drone)
+[View Repository →](https://github.com/J2MIN/px4-ros2-autonomous-drone)
+
+### 🏥 CareBridge
+
+지역 보건 인력이 많은 환자 기록을 보다 효율적으로 검토할 수 있도록 설계한 **AI-assisted prioritization prototype**입니다.
+
+**Highlights**
+- 위험 신호 기반 우선순위 워크플로우
+- Human-in-the-loop 의사결정 구조
+- React / TypeScript 기반 웹 프로토타입
+- 한국어 / 영어 / 베트남어 인터페이스
+- GitHub Pages 기반 라이브 데모
+
+[View Repository →](https://github.com/J2MIN/carebridge)  
+[Open Live Demo →](https://j2min.github.io/carebridge/)
+
+---
 
 ## Experience
 
+### Industrial UAV Development
+
 - 산업용 드론 개발 및 비행 테스트
-- Pixhawk/PX4 기반 비행제어 시스템 구성
-- LiDAR 및 카메라 기반 드론 센서 시스템 연구
-- ROS 2 기반 자율비행 시스템 개발
-- 연구 데이터 수집 및 분석
+- 비행제어장치와 센서 연동
+- 실제 비행시험에서 발생하는 문제 분석 및 검증
+- Pixhawk 기반 비행제어 시스템 구성 경험
 
-## Research
+### Undergraduate Research
 
-학부 연구 활동을 통해 드론과 센서 시스템 관련 연구를 수행하고 있으며, 학술대회 논문 작성 및 발표 경험이 있습니다.
+- LiDAR 및 Camera 기반 UAV 데이터 수집
+- 반복 비행시험 및 데이터 분석
+- 드론 및 센서 시스템 관련 연구 수행
+- 학술대회 논문 작성 및 발표
+
+---
+
+## Research & Publications
+
+- **KCC 2026** — First Author / Presenter
+- **KCC 2025** — Second Author
+
+드론, 센서 시스템, 데이터 수집 및 분석과 관련된 연구를 수행하고 있습니다.
+
+---
 
 ## Currently Working On
 
@@ -79,3 +121,14 @@ Obstacle Avoidance
      ↓
 Autonomous Flight
 ```
+
+---
+
+## Interests
+
+- Robotics Software
+- Autonomous Driving
+- Autonomous UAV
+- Sensor Fusion & Integration
+- Computer Vision
+- Localization & Navigation
