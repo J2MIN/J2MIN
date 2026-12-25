@@ -11,6 +11,32 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 
 ## Featured Projects
 
+### 🚁 Vertex — PX4 + ROS 2 Autonomous Drone
+
+부품 단위 조립부터 자율비행 소프트웨어, 실기체 비행까지 **전 과정을 총괄해 제작한 12S 헥사콥터**입니다. 비행 중 차량을 찾아 좌표를 계산하고, 사람이 승인하면 그 차량을 중심으로 원형비행하며 LiDAR·RGB-D 데이터를 기록합니다.
+
+**Flight Result**
+- 2026-12-24, 승인부터 차량 중심 원형비행까지 실기체 첫 성공 (약 69초)
+
+**Implemented**
+- 기체 조립 및 Pixhawk 6X, Raspberry Pi 5, 센서, 짐벌 통합
+- YOLOv8n + ByteTrack 차량 탐지와 픽셀 기반 지면 좌표 계산
+- 승인 조건 검사, 조종사 개입 시 중단을 포함한 임무 상태 기계
+- 실시간 영상, LiDAR, 기체 상태, 승인·정지를 다루는 웹 대시보드
+- RealSense D455, Velodyne VLP-16, 드론 자세의 MCAP 녹화
+
+**In Progress**
+- 반복 비행 및 궤적·좌표 오차 정량화
+- VIO / Localization
+- Obstacle Avoidance
+
+**Tech**
+`PX4` `ROS 2 Jazzy` `uXRCE-DDS` `Pixhawk 6X` `Raspberry Pi 5` `RealSense D455` `Velodyne VLP-16` `YOLOv8n` `Python`
+
+[View Repository →](https://github.com/J2MIN/px4-ros2-autonomous-drone)
+
+---
+
 ### 🛰️ TrailGuard — Autonomous Drone Patrol System
 
 비공식 탐방로를 자율 순찰하며 사람을 탐지하고, 관제 시스템과 연동해 현장 상황을 확인하고 대응할 수 있도록 만든 **졸업작품 프로젝트**입니다.
@@ -29,25 +55,20 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 
 ---
 
-### 🚁 PX4 + ROS 2 Autonomous Drone
+### 🏎️ KartPilot — Autonomous Racing AI
 
-Pixhawk 6X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 자율비행 플랫폼**을 개발하고 있습니다.
+[KartSim](https://github.com/kbl13350/KartSim) 환경에서 **PPO 강화학습으로 레이싱 주행을 학습하고 실험으로 검증**하는 연구 프로젝트입니다.
 
-**Implemented**
-- Pixhawk 6X ↔ Raspberry Pi 5 UART 통신
-- MAVLink 통신 검증
-- uXRCE-DDS 연결
-- ROS 2 Jazzy ↔ PX4 연동
-- `px4_msgs` 기반 PX4 데이터 수신
+**Results**
+- 최고 주행 기록 1:44.496 → **1:37.136** (차량과 학습 설정을 함께 변경)
+- JavaScript 대비 C++ 물리엔진의 평균 학습 처리량 **58% 향상** 확인 (엔진별 3 seeds)
+- 두 엔진의 물리 동등성 테스트 4/4 통과
+- 학습한 모델을 게임용 드라이버로 배포하고 일치성 검증
 
-**In Progress**
-- ROS 2 Offboard Control
-- RealSense D455 / LiDAR 연동
-- VIO / Localization
-- Obstacle Avoidance
-- Camera-based Object Tracking
+**Tech**
+`Python` `PyTorch` `PPO` `Reinforcement Learning`
 
-[View Repository →](https://github.com/J2MIN/px4-ros2-autonomous-drone)
+[View Repository →](https://github.com/J2MIN/KartPilot)
 
 ---
 
@@ -62,8 +83,8 @@ Pixhawk 6X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 
 - 한국어 / 영어 / 베트남어 인터페이스
 - GitHub Pages 기반 라이브 데모
 
-[View Repository →](https://github.com/J2MIN/carebridge)  
-[Open Live Demo →](https://j2min.github.io/carebridge/)
+[View Repository →](https://github.com/J2MIN/carebridge-console)  
+[Open Live Demo →](https://j2min.github.io/carebridge-console/)
 
 ---
 
