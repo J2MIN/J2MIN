@@ -39,7 +39,7 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 
 ### 🛰️ TrailGuard — Autonomous Drone Patrol System
 
-비공식 탐방로를 자율 순찰하며 사람을 탐지하고, 관제 시스템과 연동해 현장 상황을 확인하고 대응할 수 있도록 만든 **졸업작품 프로젝트**입니다.
+비공식 탐방로를 자율 순찰하며 사람을 탐지하고, 관제 시스템과 연동해 현장 상황을 확인하고 대응할 수 있도록 만든 **졸업작품 프로젝트**입니다. 4인 팀의 **팀장으로 개발을 총괄**하며 부품 선정과 구매, 기체 조립부터 시스템 완성까지 주도했습니다.
 
 **Implemented**
 - Intel RealSense D455 영상 기반 사람 탐지
@@ -51,7 +51,9 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 - FastAPI 기반 관제 연동 및 SQLite 로그 저장
 
 **Tech**
-`Raspberry Pi 5` `RealSense D455` `YOLOv8n` `MAVLink` `ArduPilot` `FastAPI` `SQLite`
+`Pixhawk Cube Orange+` `Raspberry Pi 5` `RealSense D455` `YOLOv8n` `MAVLink` `ArduPilot` `FastAPI` `SQLite`
+
+[View Repository →](https://github.com/J2MIN/trailguard)
 
 ---
 
