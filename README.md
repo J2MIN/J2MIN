@@ -74,7 +74,7 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 
 ### 🏥 CareBridge
 
-지역 보건 인력이 많은 환자 기록을 보다 효율적으로 검토할 수 있도록 설계한 **AI-assisted prioritization prototype**입니다.
+지역 보건 인력이 많은 환자 기록을 보다 효율적으로 검토할 수 있도록 설계한 **AI-assisted prioritization prototype**입니다. 7명이 함께한 베트남·한국 팀 프로젝트에서 **개발을 담당**했습니다.
 
 **Highlights**
 - 위험 신호 기반 우선순위 워크플로우
