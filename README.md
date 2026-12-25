@@ -31,10 +31,10 @@ IoT를 전공하고 있으며, 산업용 드론 개발과 비행 테스트 경�
 
 ### 🚁 PX4 + ROS 2 Autonomous Drone
 
-Pixhawk 5X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 자율비행 플랫폼**을 개발하고 있습니다.
+Pixhawk 6X와 Raspberry Pi 5를 기반으로 **ROS 2와 PX4를 직접 연동한 자율비행 플랫폼**을 개발하고 있습니다.
 
 **Implemented**
-- Pixhawk 5X ↔ Raspberry Pi 5 UART 통신
+- Pixhawk 6X ↔ Raspberry Pi 5 UART 통신
 - MAVLink 통신 검증
 - uXRCE-DDS 연결
 - ROS 2 Jazzy ↔ PX4 연동
